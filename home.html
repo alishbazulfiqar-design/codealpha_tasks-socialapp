@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="nav-bar">
+            <h3>Home Feed</h3>
+            <span onclick="window.location.href='profile.html'" style="cursor:pointer; font-weight: bold; color: var(--primary-color);">My Profile</span>
+        </div>
+        <div class="content" style="height: auto;">
+            <div class="post-card">
+                <div class="post-header" onclick="window.location.href='profile.html'">@alex_dev</div>
+                <p>Just launched my first Express.js web server! Node.js is incredibly fast! 🚀</p>
+                <div class="actions">
+                    <span onclick="toggleLike(this)">❤️ 12 Likes</span>
+                    <span onclick="window.location.href='post.html'">💬 3 Comments</span>
+                </div>
+            </div>
+
+            <div class="post-card">
+                <div class="post-header" onclick="window.location.href='profile.html'">@code_alpha</div>
+                <p>Full stack application development challenges build incredible engineering habits.</p>
+                <div class="actions">
+                    <span onclick="toggleLike(this)">❤️ 45 Likes</span>
+                    <span onclick="window.location.href='post.html'">💬 8 Comments</span>
+                </div>
+                 <div class="post-card">
+                <div class="post-header" onclick="window.location.href='profile.html'">@Aris_dev</div>
+                <p>Just launched my first Express.js web server! Node.js is incredibly fast! 🚀</p>
+                <div class="actions">
+                    <span onclick="toggleLike(this)">❤️ 12 Likes</span>
+                    <span onclick="window.location.href='post.html'">💬 3 Comments</span>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        function toggleLike(element) {
+            element.innerText = element.innerText.includes('❤️') ? '💖 Liked!' : '❤️ Like';
+        }
+    </script>
+</body>
+</html>
